@@ -1,0 +1,6 @@
+{
+  "name": "Horologi Istana",
+  "description": "Aplikasi jam dinding analog mewah dengan delapan desain pilihan, jarum jam berdetak nyata, penyebut waktu bahasa Indonesia lengkap dengan detik, serta pengaturan latar belakang kustom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
